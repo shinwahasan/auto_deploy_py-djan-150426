@@ -1,0 +1,24 @@
+[Service]
+User=b'user'
+WorkingDirectory='PATH'
+
+# environment
+Environment=HOME='PATH'
+Environment=USER='user'
+Environment=LOGNAME='user'
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+ExecStart='PATH'
+
+Restart=always
+RestartSec=5
+
+# avoid buffer failed
+Environment=PYTHONUNBUFFERED=1
+
+StandardOutput=append:/var/log/discord-bot.log
+StandardError=append:/var/log/discord-bot.log
+
+[Install]
+WantedBy=multi-user.target
+
