@@ -5,7 +5,6 @@ WorkingDirectory='PATH'
 # environment
 Environment=HOME='PATH'
 Environment=USER='user'
-Environment=LOGNAME='user'
 Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
 ExecStart='PATH'
